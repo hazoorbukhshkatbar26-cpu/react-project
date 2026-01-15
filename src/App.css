@@ -1,0 +1,71 @@
+.App {
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 20px;
+  font-family: 'Arial', sans-serif;
+  text-align: center;
+}
+
+.loading {
+  font-size: 24px;
+  margin: 100px;
+  color: #007bff;
+  text-align: center;
+}
+
+.error {
+  font-size: 24px;
+  margin: 100px;
+  color: #dc3545;
+  text-align: center;
+}
+
+.user-list {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 30px 0;
+  border: 2px solid #007bff;
+}
+
+.user-list h2 {
+  color: #007bff;
+  margin-bottom: 20px;
+}
+
+.user-list ul {
+  list-style: none;
+  padding: 0;
+}
+
+.user-list li {
+  background: white;
+  margin: 15px 0;
+  padding: 15px;
+  border-radius: 8px;
+  border-left: 5px solid #28a745;
+  text-align: left;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+button {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin: 20px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+p {
+  font-size: 18px;
+  color: #333;
+  font-weight: bold;
+}
